@@ -1,0 +1,800 @@
+[
+  {
+    "complaint_id": "CIV-2026-0001",
+    "citizen_name": "Rajesh Deshmukh",
+    "city": "Pune",
+    "ward": "Ward 12 - Kothrud, Pune",
+    "issue_type": "Pothole",
+    "description": "Large asphalt crater near Paud Road junction causing vehicle damage.",
+    "location_text": "Paud Road, near Kothrud Depot, Pune",
+    "latitude": 18.5074,
+    "longitude": 73.8077,
+    "photo_hash": "336d8301cd3a4a43ac5a1b42180504f7e8ce0b186af376ff9a9d1e731446cbaf",
+    "submitted_at": "2026-08-22T12:45:53.701380+00:00",
+    "status": "CLOSED",
+    "risk_score": 76.0,
+    "priority": "HIGH",
+    "assigned_department": "Public Works Department (PWD)",
+    "assigned_worker_id": "WRK-PUNE-01",
+    "resolution_eta": "2026-08-24T12:45:53.701380+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Pothole",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Pothole from description: 'Large asphalt crater near Paud Road junction causing vehicle damage.'."
+    },
+    "risk_analysis": {
+      "score": 76.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 30,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 76,
+        "final_score": 76.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.701380+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Set up safety barricades and divert local traffic",
+        "Clean out loose debris and standing water from pothole cavity",
+        "Apply tack coat binder emulsion to cavity base and walls",
+        "Fill cavity with asphalt mix and compact thoroughly using roller",
+        "Inspect surface level alignment and reopen traffic lane"
+      ],
+      "budget_inr": 26400.0,
+      "required_materials": [
+        "Asphalt Cold Mix",
+        "Bituminous Emulsion",
+        "Vibratory Compactor",
+        "Warning Barricades"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Public Works Department (PWD)"
+    },
+    "drone_verdict": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.701380+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Rajesh Deshmukh"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.703131+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 76.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.711476+00:00",
+        "note": "Assigned to worker WRK-PUNE-01 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      },
+      {
+        "status": "ACCEPTED",
+        "timestamp": "2026-08-22T12:45:53.712888+00:00",
+        "note": "Work assignment accepted by field worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "IN_PROGRESS",
+        "timestamp": "2026-08-22T12:45:53.714937+00:00",
+        "note": "On-site repair work initiated by worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "COMPLETION_UPLOADED",
+        "timestamp": "2026-08-22T12:45:53.716971+00:00",
+        "note": "Post-repair completion photo submitted by worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "VERIFIED_COMPLETE",
+        "timestamp": "2026-08-22T12:45:53.716971+00:00",
+        "note": "Visual remediation verified complete (100.0%).",
+        "actor": "DroneVerificationAgent"
+      },
+      {
+        "status": "CITIZEN_RATED",
+        "timestamp": "2026-08-22T12:45:53.719445+00:00",
+        "note": "Citizen Rating: 5/5 stars. Comment: Quick response and excellent repair!",
+        "actor": "Rajesh Deshmukh"
+      },
+      {
+        "status": "CLOSED",
+        "timestamp": "2026-08-22T12:45:53.721176+00:00",
+        "note": "Ticket closed. SLA Adhered: True (Duration: 0.00h).",
+        "actor": "SYSTEM"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0002",
+    "citizen_name": "Sunita Patil",
+    "city": "Pune",
+    "ward": "Ward 15 - Viman Nagar, Pune",
+    "issue_type": "Garbage Overflow",
+    "description": "Overflowing waste bins near Phoenix Marketcity creating unhygienic conditions.",
+    "location_text": "Datta Mandir Chowk, Viman Nagar, Pune",
+    "latitude": 18.5679,
+    "longitude": 73.9143,
+    "photo_hash": "4bbf3f73c731d1b6ac398be39134e769943ba45982e6b3b1f3c3d9b74d90948b",
+    "submitted_at": "2026-08-22T12:45:53.722827+00:00",
+    "status": "VERIFIED_COMPLETE",
+    "risk_score": 66.0,
+    "priority": "HIGH",
+    "assigned_department": "Solid Waste Management",
+    "assigned_worker_id": "WRK-PUNE-02",
+    "resolution_eta": "2026-08-24T12:45:53.722827+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Garbage Overflow",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Garbage Overflow from description: 'Overflowing waste bins near Phoenix Marketcity creating unhygienic conditions.'."
+    },
+    "risk_analysis": {
+      "score": 66.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 20,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 66,
+        "final_score": 66.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.722827+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Dispatch heavy waste compactor vehicle to location",
+        "Clear overflow garbage piles and sweep surrounding pavement",
+        "Apply eco-friendly disinfectant and odor neutralizer spray",
+        "Place anti-dumping signage and notify local sanitation inspector"
+      ],
+      "budget_inr": 17900.0,
+      "required_materials": [
+        "Compactor Truck",
+        "Disinfectant Sanitizer Spray",
+        "Heavy-Duty Shovels",
+        "Biodegradable Waste Bags"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Solid Waste Management"
+    },
+    "drone_verdict": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.722827+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Sunita Patil"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.724998+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 66.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.728138+00:00",
+        "note": "Assigned to worker WRK-PUNE-02 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      },
+      {
+        "status": "ACCEPTED",
+        "timestamp": "2026-08-22T12:45:53.730794+00:00",
+        "note": "Work assignment accepted by field worker WRK-PUNE-02.",
+        "actor": "WRK-PUNE-02"
+      },
+      {
+        "status": "IN_PROGRESS",
+        "timestamp": "2026-08-22T12:45:53.732526+00:00",
+        "note": "On-site repair work initiated by worker WRK-PUNE-02.",
+        "actor": "WRK-PUNE-02"
+      },
+      {
+        "status": "COMPLETION_UPLOADED",
+        "timestamp": "2026-08-22T12:45:53.734412+00:00",
+        "note": "Post-repair completion photo submitted by worker WRK-PUNE-02.",
+        "actor": "WRK-PUNE-02"
+      },
+      {
+        "status": "VERIFIED_COMPLETE",
+        "timestamp": "2026-08-22T12:45:53.734412+00:00",
+        "note": "Visual remediation verified complete (100.0%).",
+        "actor": "DroneVerificationAgent"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0003",
+    "citizen_name": "Amit Joshi",
+    "city": "Pune",
+    "ward": "Ward 8 - Shivajinagar, Pune",
+    "issue_type": "Open Drainage",
+    "description": "Uncovered sewer chamber on FC Road posing pedestrian falling hazard.",
+    "location_text": "Fergusson College Road, Shivajinagar, Pune",
+    "latitude": 18.5308,
+    "longitude": 73.8475,
+    "photo_hash": "c333b0a16913f4be4c77e6e4d5f5b0b00f0ff7366d123d939cb3c32f751f4cf0",
+    "submitted_at": "2026-08-22T12:45:53.738248+00:00",
+    "status": "VERIFIED_COMPLETE",
+    "risk_score": 76.0,
+    "priority": "HIGH",
+    "assigned_department": "Water Supply & Sewerage Board",
+    "assigned_worker_id": "WRK-PUNE-01",
+    "resolution_eta": "2026-08-24T12:45:53.738248+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Pothole",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Pothole from description: 'Uncovered sewer chamber on FC Road posing pedestrian falling hazard.'."
+    },
+    "risk_analysis": {
+      "score": 76.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 30,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 76,
+        "final_score": 76.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.738248+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Isolate municipal water main valve and set up drainage pumps",
+        "Clear pipe blockages using high-pressure hydro-jetting equipment",
+        "Inspect pipeline breach using underground sewer camera",
+        "Replace cracked pipe segment and seal joint gaskets",
+        "Test water flow and restore municipal supply line"
+      ],
+      "budget_inr": 36400.0,
+      "required_materials": [
+        "High-Pressure Hydro-Jet Pump",
+        "Replacement Concrete Pipes",
+        "Pipe Gaskets",
+        "Safety Harnesses"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Water Supply & Sewerage Board"
+    },
+    "drone_verdict": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.738248+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Amit Joshi"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.740912+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 76.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.744246+00:00",
+        "note": "Assigned to worker WRK-PUNE-01 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      },
+      {
+        "status": "ACCEPTED",
+        "timestamp": "2026-08-22T12:45:53.746853+00:00",
+        "note": "Work assignment accepted by field worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "IN_PROGRESS",
+        "timestamp": "2026-08-22T12:45:53.749355+00:00",
+        "note": "On-site repair work initiated by worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "COMPLETION_UPLOADED",
+        "timestamp": "2026-08-22T12:45:53.751807+00:00",
+        "note": "Post-repair completion photo submitted by worker WRK-PUNE-01.",
+        "actor": "WRK-PUNE-01"
+      },
+      {
+        "status": "VERIFIED_COMPLETE",
+        "timestamp": "2026-08-22T12:45:53.751807+00:00",
+        "note": "Visual remediation verified complete (100.0%).",
+        "actor": "DroneVerificationAgent"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0004",
+    "citizen_name": "Pooja Kulkarni",
+    "city": "Nagpur",
+    "ward": "Ward 22 - Dharampeth, Nagpur",
+    "issue_type": "Dark Streetlights",
+    "description": "Multiple streetlights non-functional along West High Court Road.",
+    "location_text": "WHC Road, Dharampeth, Nagpur",
+    "latitude": 21.1458,
+    "longitude": 79.0882,
+    "photo_hash": "7bd7a3d5774ebe2762771462752f73c4715e591c86bc59efe439a8172c4ae330",
+    "submitted_at": "2026-08-22T12:45:53.755093+00:00",
+    "status": "IN_PROGRESS",
+    "risk_score": 76.0,
+    "priority": "HIGH",
+    "assigned_department": "Electrical & Lighting Department",
+    "assigned_worker_id": "WRK-NAG-01",
+    "resolution_eta": "2026-08-24T12:45:53.755093+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Pothole",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Pothole from description: 'Multiple streetlights non-functional along West High Court Road.'."
+    },
+    "risk_analysis": {
+      "score": 76.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 30,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 76,
+        "final_score": 76.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.755093+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "De-energize street lighting section circuit breaker",
+        "Deploy bucket truck to inspect lamp fixture and wiring",
+        "Replace burned-out LED luminaire unit and damaged cabling",
+        "Test automatic light sensor and restore main circuit power"
+      ],
+      "budget_inr": 17400.0,
+      "required_materials": [
+        "LED Streetlight Arm Fixture",
+        "Bucket Elevator Truck",
+        "Insulated Wiring Harness",
+        "Circuit Breaker"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Electrical & Lighting Department"
+    },
+    "drone_verdict": null,
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.755093+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Pooja Kulkarni"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.758647+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 76.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.762227+00:00",
+        "note": "Assigned to worker WRK-NAG-01 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      },
+      {
+        "status": "ACCEPTED",
+        "timestamp": "2026-08-22T12:45:53.765921+00:00",
+        "note": "Work assignment accepted by field worker WRK-NAG-01.",
+        "actor": "WRK-NAG-01"
+      },
+      {
+        "status": "IN_PROGRESS",
+        "timestamp": "2026-08-22T12:45:53.768712+00:00",
+        "note": "On-site repair work initiated by worker WRK-NAG-01.",
+        "actor": "WRK-NAG-01"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0005",
+    "citizen_name": "Vikas Raut",
+    "city": "Nagpur",
+    "ward": "Ward 14 - Sitabuldi, Nagpur",
+    "issue_type": "Pothole",
+    "description": "Deep pothole outside Sitabuldi Metro Station.",
+    "location_text": "Tekdi Road, Sitabuldi, Nagpur",
+    "latitude": 21.1466,
+    "longitude": 79.0888,
+    "photo_hash": "8bfc63867f12622bdc26d68157f4606445b0af71f29f4eb90df6119c23e3da81",
+    "submitted_at": "2026-08-22T12:45:53.772405+00:00",
+    "status": "IN_PROGRESS",
+    "risk_score": 76.0,
+    "priority": "HIGH",
+    "assigned_department": "Public Works Department (PWD)",
+    "assigned_worker_id": "WRK-NAG-02",
+    "resolution_eta": "2026-08-24T12:45:53.772405+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Pothole",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Pothole from description: 'Deep pothole outside Sitabuldi Metro Station.'."
+    },
+    "risk_analysis": {
+      "score": 76.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 30,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 76,
+        "final_score": 76.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 2,
+      "summary": "Found 2 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.755093+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Set up safety barricades and divert local traffic",
+        "Clean out loose debris and standing water from pothole cavity",
+        "Apply tack coat binder emulsion to cavity base and walls",
+        "Fill cavity with asphalt mix and compact thoroughly using roller",
+        "Inspect surface level alignment and reopen traffic lane"
+      ],
+      "budget_inr": 26400.0,
+      "required_materials": [
+        "Asphalt Cold Mix",
+        "Bituminous Emulsion",
+        "Vibratory Compactor",
+        "Warning Barricades"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Public Works Department (PWD)"
+    },
+    "drone_verdict": null,
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.772405+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Vikas Raut"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.775453+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 76.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.779612+00:00",
+        "note": "Assigned to worker WRK-NAG-02 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      },
+      {
+        "status": "ACCEPTED",
+        "timestamp": "2026-08-22T12:45:53.783305+00:00",
+        "note": "Work assignment accepted by field worker WRK-NAG-02.",
+        "actor": "WRK-NAG-02"
+      },
+      {
+        "status": "IN_PROGRESS",
+        "timestamp": "2026-08-22T12:45:53.786841+00:00",
+        "note": "On-site repair work initiated by worker WRK-NAG-02.",
+        "actor": "WRK-NAG-02"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0006",
+    "citizen_name": "Sneha Gawande",
+    "city": "Nagpur",
+    "ward": "Ward 5 - Sadar, Nagpur",
+    "issue_type": "Garbage Overflow",
+    "description": "Uncollected commercial waste dump near Residency Road market.",
+    "location_text": "Residency Road, Sadar, Nagpur",
+    "latitude": 21.161,
+    "longitude": 79.08,
+    "photo_hash": "e7cc69e987b091cc67754632c7e714e34e129589b8fbf33630251ffaccd8c156",
+    "submitted_at": "2026-08-22T12:45:53.790592+00:00",
+    "status": "ASSIGNED",
+    "risk_score": 76.0,
+    "priority": "HIGH",
+    "assigned_department": "Solid Waste Management",
+    "assigned_worker_id": "WRK-NAG-01",
+    "resolution_eta": "2026-08-24T12:45:53.790592+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Pothole",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Pothole from description: 'Uncollected commercial waste dump near Residency Road market.'."
+    },
+    "risk_analysis": {
+      "score": 76.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 30,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 76,
+        "final_score": 76.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.790592+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Dispatch heavy waste compactor vehicle to location",
+        "Clear overflow garbage piles and sweep surrounding pavement",
+        "Apply eco-friendly disinfectant and odor neutralizer spray",
+        "Place anti-dumping signage and notify local sanitation inspector"
+      ],
+      "budget_inr": 19400.0,
+      "required_materials": [
+        "Compactor Truck",
+        "Disinfectant Sanitizer Spray",
+        "Heavy-Duty Shovels",
+        "Biodegradable Waste Bags"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Solid Waste Management"
+    },
+    "drone_verdict": null,
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.790592+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Sneha Gawande"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.793999+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 76.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.798220+00:00",
+        "note": "Assigned to worker WRK-NAG-01 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0007",
+    "citizen_name": "Mahesh Shinde",
+    "city": "Pune",
+    "ward": "Ward 20 - Hadapsar, Pune",
+    "issue_type": "Open Drainage",
+    "description": "Broken drainage canal concrete slab near Magarpatta entrance.",
+    "location_text": "Solapur Road, Hadapsar, Pune",
+    "latitude": 18.5089,
+    "longitude": 73.9259,
+    "photo_hash": "c333b0a16913f4be4c77e6e4d5f5b0b00f0ff7366d123d939cb3c32f751f4cf0",
+    "submitted_at": "2026-08-22T12:45:53.801624+00:00",
+    "status": "ASSIGNED",
+    "risk_score": 71.0,
+    "priority": "HIGH",
+    "assigned_department": "Water Supply & Sewerage Board",
+    "assigned_worker_id": "WRK-PUNE-02",
+    "resolution_eta": "2026-08-24T12:45:53.801624+00:00",
+    "hazard_flags": [
+      "heavy_traffic"
+    ],
+    "is_recurring": true,
+    "vision_analysis": {
+      "issue_confirmed": true,
+      "detected_type": "Drainage",
+      "severity_score": 7,
+      "confidence": 0.88,
+      "hazard_flags": [
+        "heavy_traffic"
+      ],
+      "description": "Confirmed Drainage from description: 'Broken drainage canal concrete slab near Magarpatta entrance.'."
+    },
+    "risk_analysis": {
+      "score": 71.0,
+      "priority": "HIGH",
+      "calculation": {
+        "base_score": 25,
+        "near_school_bonus": 0,
+        "heavy_traffic_bonus": 15,
+        "severity_bonus": 21,
+        "recurring_bonus": 10,
+        "raw_score": 71,
+        "final_score": 71.0
+      }
+    },
+    "memory_analysis": {
+      "is_recurring": true,
+      "recurring_count": 1,
+      "summary": "Found 1 prior complaint(s) within 150-meter radius in past 180 days.",
+      "first_reported_at": "2026-08-22T12:45:53.801624+00:00"
+    },
+    "planning_analysis": {
+      "steps": [
+        "Isolate municipal water main valve and set up drainage pumps",
+        "Clear pipe blockages using high-pressure hydro-jetting equipment",
+        "Inspect pipeline breach using underground sewer camera",
+        "Replace cracked pipe segment and seal joint gaskets",
+        "Test water flow and restore municipal supply line"
+      ],
+      "budget_inr": 35650.0,
+      "required_materials": [
+        "High-Pressure Hydro-Jet Pump",
+        "Replacement Concrete Pipes",
+        "Pipe Gaskets",
+        "Safety Harnesses"
+      ],
+      "team_size": 4,
+      "duration_hours": 6.0,
+      "department": "Water Supply & Sewerage Board"
+    },
+    "drone_verdict": null,
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.801624+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Mahesh Shinde"
+      },
+      {
+        "status": "AI_ANALYZED",
+        "timestamp": "2026-08-22T12:45:53.805576+00:00",
+        "note": "AI analysis complete. Priority: HIGH, Risk: 71.0.",
+        "actor": "AutonomousEngine"
+      },
+      {
+        "status": "ASSIGNED",
+        "timestamp": "2026-08-22T12:45:53.810521+00:00",
+        "note": "Assigned to worker WRK-PUNE-02 by AUTHORITY-PMC-01.",
+        "actor": "AUTHORITY-PMC-01"
+      }
+    ]
+  },
+  {
+    "complaint_id": "CIV-2026-0008",
+    "citizen_name": "Anil Wankhede",
+    "city": "Nagpur",
+    "ward": "Ward 18 - Mankapur, Nagpur",
+    "issue_type": "Dark Streetlights",
+    "description": "Broken lamp fixture on Ring Road near Mankapur stadium.",
+    "location_text": "Ring Road, Mankapur, Nagpur",
+    "latitude": 21.185,
+    "longitude": 79.073,
+    "photo_hash": "7bd7a3d5774ebe2762771462752f73c4715e591c86bc59efe439a8172c4ae330",
+    "submitted_at": "2026-08-22T12:45:53.814533+00:00",
+    "status": "PENDING",
+    "risk_score": 0.0,
+    "priority": "LOW",
+    "assigned_department": null,
+    "assigned_worker_id": null,
+    "resolution_eta": null,
+    "hazard_flags": [],
+    "is_recurring": false,
+    "vision_analysis": null,
+    "risk_analysis": null,
+    "memory_analysis": null,
+    "planning_analysis": null,
+    "drone_verdict": null,
+    "status_history": [
+      {
+        "status": "PENDING",
+        "timestamp": "2026-08-22T12:45:53.814533+00:00",
+        "note": "Complaint submitted by citizen.",
+        "actor": "Anil Wankhede"
+      }
+    ]
+  }
+]

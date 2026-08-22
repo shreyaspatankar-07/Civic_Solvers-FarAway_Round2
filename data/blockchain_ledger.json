@@ -1,0 +1,574 @@
+[
+  {
+    "block_index": 0,
+    "timestamp": "2026-08-22T12:45:53.701438+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Rajesh Deshmukh",
+    "payload": {
+      "citizen_name": "Rajesh Deshmukh",
+      "city": "Pune",
+      "ward": "Ward 12 - Kothrud, Pune",
+      "issue_type": "Pothole",
+      "photo_hash": "336d8301cd3a4a43ac5a1b42180504f7e8ce0b186af376ff9a9d1e731446cbaf"
+    },
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "current_hash": "d3e8bcdecf01b0a7f7e42f140e7e9835540581450abf10b2ac3df1de418f25b8"
+  },
+  {
+    "block_index": 1,
+    "timestamp": "2026-08-22T12:45:53.709473+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 76.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.701380+00:00",
+      "assigned_department": "Public Works Department (PWD)",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "d3e8bcdecf01b0a7f7e42f140e7e9835540581450abf10b2ac3df1de418f25b8",
+    "current_hash": "67fc402b75a1b8442ef89a341810cf3df78c7e99d0b80c8678aa5c2e7b180449"
+  },
+  {
+    "block_index": 2,
+    "timestamp": "2026-08-22T12:45:53.711503+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-PUNE-01",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "67fc402b75a1b8442ef89a341810cf3df78c7e99d0b80c8678aa5c2e7b180449",
+    "current_hash": "1a2a49b020ab53676a1d3094f7820fe5e4e99a2d19de6f949ee6c7f273903a12"
+  },
+  {
+    "block_index": 3,
+    "timestamp": "2026-08-22T12:45:53.712901+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "ACCEPTED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "1a2a49b020ab53676a1d3094f7820fe5e4e99a2d19de6f949ee6c7f273903a12",
+    "current_hash": "62104d5357830fee532e134e3f88c4be5500bde8182d47b04e081e3c9cd754de"
+  },
+  {
+    "block_index": 4,
+    "timestamp": "2026-08-22T12:45:53.714954+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "WORK_STARTED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "62104d5357830fee532e134e3f88c4be5500bde8182d47b04e081e3c9cd754de",
+    "current_hash": "e6bc5b7c0779118040b2d247636fe5f924a751947b810f9c4565118cb34c98c5"
+  },
+  {
+    "block_index": 5,
+    "timestamp": "2026-08-22T12:45:53.716989+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "COMPLETION_UPLOADED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "e6bc5b7c0779118040b2d247636fe5f924a751947b810f9c4565118cb34c98c5",
+    "current_hash": "2aa6db525e6772b17a6c1fb615904b6d47a9361f943a122437c5d62d97ff27ec"
+  },
+  {
+    "block_index": 6,
+    "timestamp": "2026-08-22T12:45:53.717867+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "DRONE_VERIFIED",
+    "actor": "DroneVerificationAgent",
+    "payload": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "previous_hash": "2aa6db525e6772b17a6c1fb615904b6d47a9361f943a122437c5d62d97ff27ec",
+    "current_hash": "bdbf28873df53031fdbee4476e9022772667eda41711a347a6cf31f92f8a0f37"
+  },
+  {
+    "block_index": 7,
+    "timestamp": "2026-08-22T12:45:53.719460+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "CITIZEN_RATED",
+    "actor": "Rajesh Deshmukh",
+    "payload": {
+      "rating": 5,
+      "comment": "Quick response and excellent repair!"
+    },
+    "previous_hash": "bdbf28873df53031fdbee4476e9022772667eda41711a347a6cf31f92f8a0f37",
+    "current_hash": "04e9f90c1274ae069d18d2c347b3181a37a121bdd2320dcf726485e0106b6461"
+  },
+  {
+    "block_index": 8,
+    "timestamp": "2026-08-22T12:45:53.721203+00:00",
+    "ticket_id": "CIV-2026-0001",
+    "event": "CLOSED",
+    "actor": "SYSTEM",
+    "payload": {
+      "sla_adhered": true,
+      "duration_hours": 0.0
+    },
+    "previous_hash": "04e9f90c1274ae069d18d2c347b3181a37a121bdd2320dcf726485e0106b6461",
+    "current_hash": "1eaa88a313fa7f17ae4a211c9f9bfb3d90e3ff1ceb82348074a82e1fcdf007bd"
+  },
+  {
+    "block_index": 9,
+    "timestamp": "2026-08-22T12:45:53.722871+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Sunita Patil",
+    "payload": {
+      "citizen_name": "Sunita Patil",
+      "city": "Pune",
+      "ward": "Ward 15 - Viman Nagar, Pune",
+      "issue_type": "Garbage Overflow",
+      "photo_hash": "4bbf3f73c731d1b6ac398be39134e769943ba45982e6b3b1f3c3d9b74d90948b"
+    },
+    "previous_hash": "1eaa88a313fa7f17ae4a211c9f9bfb3d90e3ff1ceb82348074a82e1fcdf007bd",
+    "current_hash": "2a5807a5ad72ce57fe3f588b476b1be8c26f21e64bbdd6e1576722feaa2081b4"
+  },
+  {
+    "block_index": 10,
+    "timestamp": "2026-08-22T12:45:53.725905+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 66.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.722827+00:00",
+      "assigned_department": "Solid Waste Management",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "2a5807a5ad72ce57fe3f588b476b1be8c26f21e64bbdd6e1576722feaa2081b4",
+    "current_hash": "08d497bd98b949e91cef82a56a4d10349f4fb799d2fd677ae47aa8a0a2190617"
+  },
+  {
+    "block_index": 11,
+    "timestamp": "2026-08-22T12:45:53.728163+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-PUNE-02",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "08d497bd98b949e91cef82a56a4d10349f4fb799d2fd677ae47aa8a0a2190617",
+    "current_hash": "1ff3f710c574984ed2033ec91e7c607fd241adf2f2c2ea8def16bd4086a91d2d"
+  },
+  {
+    "block_index": 12,
+    "timestamp": "2026-08-22T12:45:53.730811+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "ACCEPTED",
+    "actor": "WRK-PUNE-02",
+    "payload": {
+      "worker_id": "WRK-PUNE-02"
+    },
+    "previous_hash": "1ff3f710c574984ed2033ec91e7c607fd241adf2f2c2ea8def16bd4086a91d2d",
+    "current_hash": "2201f359aed553e9831acd9950a2a3bb1526ecf70f74ff111702f7d3dfa2dda4"
+  },
+  {
+    "block_index": 13,
+    "timestamp": "2026-08-22T12:45:53.732539+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "WORK_STARTED",
+    "actor": "WRK-PUNE-02",
+    "payload": {
+      "worker_id": "WRK-PUNE-02"
+    },
+    "previous_hash": "2201f359aed553e9831acd9950a2a3bb1526ecf70f74ff111702f7d3dfa2dda4",
+    "current_hash": "6cd69a43cc1692cfa5304db38642611aaf75744df0cda3adb89b6014425f236a"
+  },
+  {
+    "block_index": 14,
+    "timestamp": "2026-08-22T12:45:53.734434+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "COMPLETION_UPLOADED",
+    "actor": "WRK-PUNE-02",
+    "payload": {
+      "worker_id": "WRK-PUNE-02"
+    },
+    "previous_hash": "6cd69a43cc1692cfa5304db38642611aaf75744df0cda3adb89b6014425f236a",
+    "current_hash": "b3a5786d413a84da88454abdc1658dc1b9f467efe2c40214a9e8d1c33b948209"
+  },
+  {
+    "block_index": 15,
+    "timestamp": "2026-08-22T12:45:53.735598+00:00",
+    "ticket_id": "CIV-2026-0002",
+    "event": "DRONE_VERIFIED",
+    "actor": "DroneVerificationAgent",
+    "payload": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "previous_hash": "b3a5786d413a84da88454abdc1658dc1b9f467efe2c40214a9e8d1c33b948209",
+    "current_hash": "728d1d95c8fb645227529763c7499d40e62b65d394ba6cc7741a81fbfb65bfd4"
+  },
+  {
+    "block_index": 16,
+    "timestamp": "2026-08-22T12:45:53.738278+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Amit Joshi",
+    "payload": {
+      "citizen_name": "Amit Joshi",
+      "city": "Pune",
+      "ward": "Ward 8 - Shivajinagar, Pune",
+      "issue_type": "Open Drainage",
+      "photo_hash": "c333b0a16913f4be4c77e6e4d5f5b0b00f0ff7366d123d939cb3c32f751f4cf0"
+    },
+    "previous_hash": "728d1d95c8fb645227529763c7499d40e62b65d394ba6cc7741a81fbfb65bfd4",
+    "current_hash": "ceb316e73c9a137b7aa08565e9ab85d35d58ee659039e202e21fa9e1a5762050"
+  },
+  {
+    "block_index": 17,
+    "timestamp": "2026-08-22T12:45:53.741581+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 76.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.738248+00:00",
+      "assigned_department": "Water Supply & Sewerage Board",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "ceb316e73c9a137b7aa08565e9ab85d35d58ee659039e202e21fa9e1a5762050",
+    "current_hash": "a38b802aefbcd25eeca9e292afd206875ff71abb8946ede032dd64fe37307d18"
+  },
+  {
+    "block_index": 18,
+    "timestamp": "2026-08-22T12:45:53.744264+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-PUNE-01",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "a38b802aefbcd25eeca9e292afd206875ff71abb8946ede032dd64fe37307d18",
+    "current_hash": "2383e2a29bd0c01f0a5f92d8745c1797c7d4b1065f47ebb7a8b4a5b698bea046"
+  },
+  {
+    "block_index": 19,
+    "timestamp": "2026-08-22T12:45:53.746868+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "ACCEPTED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "2383e2a29bd0c01f0a5f92d8745c1797c7d4b1065f47ebb7a8b4a5b698bea046",
+    "current_hash": "30902af46819b5c2df72551f3411f9496531c59194ac2cdc81ff171acd5ef4d5"
+  },
+  {
+    "block_index": 20,
+    "timestamp": "2026-08-22T12:45:53.749371+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "WORK_STARTED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "30902af46819b5c2df72551f3411f9496531c59194ac2cdc81ff171acd5ef4d5",
+    "current_hash": "eca01d50b13ecdd23883319f6576494821428aec1f2332cf03e0394168795965"
+  },
+  {
+    "block_index": 21,
+    "timestamp": "2026-08-22T12:45:53.751821+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "COMPLETION_UPLOADED",
+    "actor": "WRK-PUNE-01",
+    "payload": {
+      "worker_id": "WRK-PUNE-01"
+    },
+    "previous_hash": "eca01d50b13ecdd23883319f6576494821428aec1f2332cf03e0394168795965",
+    "current_hash": "70dd9032d4e326feba34acfeb94e19595287b57c501827c5616659289fb45202"
+  },
+  {
+    "block_index": 22,
+    "timestamp": "2026-08-22T12:45:53.752833+00:00",
+    "ticket_id": "CIV-2026-0003",
+    "event": "DRONE_VERIFIED",
+    "actor": "DroneVerificationAgent",
+    "payload": {
+      "verdict": "VERIFIED_COMPLETE",
+      "completion_percentage": 100.0,
+      "confidence": 0.9,
+      "notes": "Fallback offline verification: Site remediation visually confirmed complete."
+    },
+    "previous_hash": "70dd9032d4e326feba34acfeb94e19595287b57c501827c5616659289fb45202",
+    "current_hash": "ed85f3b5a4003a1fc679f25b860deb398e24211f0ef0efe816f742bf9546d3c9"
+  },
+  {
+    "block_index": 23,
+    "timestamp": "2026-08-22T12:45:53.755115+00:00",
+    "ticket_id": "CIV-2026-0004",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Pooja Kulkarni",
+    "payload": {
+      "citizen_name": "Pooja Kulkarni",
+      "city": "Nagpur",
+      "ward": "Ward 22 - Dharampeth, Nagpur",
+      "issue_type": "Dark Streetlights",
+      "photo_hash": "7bd7a3d5774ebe2762771462752f73c4715e591c86bc59efe439a8172c4ae330"
+    },
+    "previous_hash": "ed85f3b5a4003a1fc679f25b860deb398e24211f0ef0efe816f742bf9546d3c9",
+    "current_hash": "026c65e36b3dabbe61217e7c5dff11a7c487d8d0a1765656711ad4dcaa610c81"
+  },
+  {
+    "block_index": 24,
+    "timestamp": "2026-08-22T12:45:53.759431+00:00",
+    "ticket_id": "CIV-2026-0004",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 76.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.755093+00:00",
+      "assigned_department": "Electrical & Lighting Department",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "026c65e36b3dabbe61217e7c5dff11a7c487d8d0a1765656711ad4dcaa610c81",
+    "current_hash": "af6e1a6cf407cddd5e7e39bad5ebb315f36411b3acd335fdf8dc4a1f7e2fa585"
+  },
+  {
+    "block_index": 25,
+    "timestamp": "2026-08-22T12:45:53.762249+00:00",
+    "ticket_id": "CIV-2026-0004",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-NAG-01",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "af6e1a6cf407cddd5e7e39bad5ebb315f36411b3acd335fdf8dc4a1f7e2fa585",
+    "current_hash": "0c4428ac91e8ba8476d44c0500f475863f73c7df7ddd60cd4fb29bc5ffb8cdc2"
+  },
+  {
+    "block_index": 26,
+    "timestamp": "2026-08-22T12:45:53.765943+00:00",
+    "ticket_id": "CIV-2026-0004",
+    "event": "ACCEPTED",
+    "actor": "WRK-NAG-01",
+    "payload": {
+      "worker_id": "WRK-NAG-01"
+    },
+    "previous_hash": "0c4428ac91e8ba8476d44c0500f475863f73c7df7ddd60cd4fb29bc5ffb8cdc2",
+    "current_hash": "7dbba1576273520e5db7092243088fc71b392af1e547aaf1726a77f1c6719974"
+  },
+  {
+    "block_index": 27,
+    "timestamp": "2026-08-22T12:45:53.768727+00:00",
+    "ticket_id": "CIV-2026-0004",
+    "event": "WORK_STARTED",
+    "actor": "WRK-NAG-01",
+    "payload": {
+      "worker_id": "WRK-NAG-01"
+    },
+    "previous_hash": "7dbba1576273520e5db7092243088fc71b392af1e547aaf1726a77f1c6719974",
+    "current_hash": "7e67f54c91d26b5d89f870b963ae4610a34a34feab991f3debde8b74dbd591c7"
+  },
+  {
+    "block_index": 28,
+    "timestamp": "2026-08-22T12:45:53.772427+00:00",
+    "ticket_id": "CIV-2026-0005",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Vikas Raut",
+    "payload": {
+      "citizen_name": "Vikas Raut",
+      "city": "Nagpur",
+      "ward": "Ward 14 - Sitabuldi, Nagpur",
+      "issue_type": "Pothole",
+      "photo_hash": "8bfc63867f12622bdc26d68157f4606445b0af71f29f4eb90df6119c23e3da81"
+    },
+    "previous_hash": "7e67f54c91d26b5d89f870b963ae4610a34a34feab991f3debde8b74dbd591c7",
+    "current_hash": "936ea7b8b21b002038d81e395aff91791592bbe8d5d04f0594674b4463091362"
+  },
+  {
+    "block_index": 29,
+    "timestamp": "2026-08-22T12:45:53.776540+00:00",
+    "ticket_id": "CIV-2026-0005",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 76.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.772405+00:00",
+      "assigned_department": "Public Works Department (PWD)",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "936ea7b8b21b002038d81e395aff91791592bbe8d5d04f0594674b4463091362",
+    "current_hash": "e70ac0864e83ca1f6592a19028ffb82ef11d9e6d15b8c196111970ee05527ee9"
+  },
+  {
+    "block_index": 30,
+    "timestamp": "2026-08-22T12:45:53.779630+00:00",
+    "ticket_id": "CIV-2026-0005",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-NAG-02",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "e70ac0864e83ca1f6592a19028ffb82ef11d9e6d15b8c196111970ee05527ee9",
+    "current_hash": "a3541051efae8f6af93e8b254351f645cc0560d93fad4614cce3728d61c82ec0"
+  },
+  {
+    "block_index": 31,
+    "timestamp": "2026-08-22T12:45:53.783322+00:00",
+    "ticket_id": "CIV-2026-0005",
+    "event": "ACCEPTED",
+    "actor": "WRK-NAG-02",
+    "payload": {
+      "worker_id": "WRK-NAG-02"
+    },
+    "previous_hash": "a3541051efae8f6af93e8b254351f645cc0560d93fad4614cce3728d61c82ec0",
+    "current_hash": "f1824727392b8f0de412432a04de4ba191755f73865bc1796757e1971818d129"
+  },
+  {
+    "block_index": 32,
+    "timestamp": "2026-08-22T12:45:53.786858+00:00",
+    "ticket_id": "CIV-2026-0005",
+    "event": "WORK_STARTED",
+    "actor": "WRK-NAG-02",
+    "payload": {
+      "worker_id": "WRK-NAG-02"
+    },
+    "previous_hash": "f1824727392b8f0de412432a04de4ba191755f73865bc1796757e1971818d129",
+    "current_hash": "288658c9520707d345205da34c3923848bd135cb69b4af47ad2234407062d385"
+  },
+  {
+    "block_index": 33,
+    "timestamp": "2026-08-22T12:45:53.790618+00:00",
+    "ticket_id": "CIV-2026-0006",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Sneha Gawande",
+    "payload": {
+      "citizen_name": "Sneha Gawande",
+      "city": "Nagpur",
+      "ward": "Ward 5 - Sadar, Nagpur",
+      "issue_type": "Garbage Overflow",
+      "photo_hash": "e7cc69e987b091cc67754632c7e714e34e129589b8fbf33630251ffaccd8c156"
+    },
+    "previous_hash": "288658c9520707d345205da34c3923848bd135cb69b4af47ad2234407062d385",
+    "current_hash": "9c55093c8408f7b9c42f5137748fbb1863d3afdf0984b921e6065fb53cf9f2e4"
+  },
+  {
+    "block_index": 34,
+    "timestamp": "2026-08-22T12:45:53.794662+00:00",
+    "ticket_id": "CIV-2026-0006",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 76.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.790592+00:00",
+      "assigned_department": "Solid Waste Management",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "9c55093c8408f7b9c42f5137748fbb1863d3afdf0984b921e6065fb53cf9f2e4",
+    "current_hash": "f69386c77d4a185d8a10b81654c00255043fe1312c860a781571dbc28a22b8b4"
+  },
+  {
+    "block_index": 35,
+    "timestamp": "2026-08-22T12:45:53.798237+00:00",
+    "ticket_id": "CIV-2026-0006",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-NAG-01",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "f69386c77d4a185d8a10b81654c00255043fe1312c860a781571dbc28a22b8b4",
+    "current_hash": "da50b7b20e9b2e2484337a9a8c21ee8abc2c2095795e7829fd2f1dca183a0111"
+  },
+  {
+    "block_index": 36,
+    "timestamp": "2026-08-22T12:45:53.801647+00:00",
+    "ticket_id": "CIV-2026-0007",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Mahesh Shinde",
+    "payload": {
+      "citizen_name": "Mahesh Shinde",
+      "city": "Pune",
+      "ward": "Ward 20 - Hadapsar, Pune",
+      "issue_type": "Open Drainage",
+      "photo_hash": "c333b0a16913f4be4c77e6e4d5f5b0b00f0ff7366d123d939cb3c32f751f4cf0"
+    },
+    "previous_hash": "da50b7b20e9b2e2484337a9a8c21ee8abc2c2095795e7829fd2f1dca183a0111",
+    "current_hash": "1c53903f65b367a9c2ebaaff44907b28c56571fd76d7fa3d539846d5aec43c5e"
+  },
+  {
+    "block_index": 37,
+    "timestamp": "2026-08-22T12:45:53.806498+00:00",
+    "ticket_id": "CIV-2026-0007",
+    "event": "AI_ANALYZED",
+    "actor": "AutonomousEngine",
+    "payload": {
+      "risk_score": 71.0,
+      "priority": "HIGH",
+      "resolution_eta": "2026-08-24T12:45:53.801624+00:00",
+      "assigned_department": "Water Supply & Sewerage Board",
+      "hazard_flags": [
+        "heavy_traffic"
+      ]
+    },
+    "previous_hash": "1c53903f65b367a9c2ebaaff44907b28c56571fd76d7fa3d539846d5aec43c5e",
+    "current_hash": "3edc29600802b2a6bf77838dd1ff1525beeeda379703ee5b457ecf1a600bfed6"
+  },
+  {
+    "block_index": 38,
+    "timestamp": "2026-08-22T12:45:53.810538+00:00",
+    "ticket_id": "CIV-2026-0007",
+    "event": "ASSIGNED",
+    "actor": "AUTHORITY-PMC-01",
+    "payload": {
+      "assigned_worker_id": "WRK-PUNE-02",
+      "authority_id": "AUTHORITY-PMC-01"
+    },
+    "previous_hash": "3edc29600802b2a6bf77838dd1ff1525beeeda379703ee5b457ecf1a600bfed6",
+    "current_hash": "61752dd98a01f715234f5adaf001a9c99b070d40a5725b28fe922e0936c3159a"
+  },
+  {
+    "block_index": 39,
+    "timestamp": "2026-08-22T12:45:53.814553+00:00",
+    "ticket_id": "CIV-2026-0008",
+    "event": "COMPLAINT_SUBMITTED",
+    "actor": "Anil Wankhede",
+    "payload": {
+      "citizen_name": "Anil Wankhede",
+      "city": "Nagpur",
+      "ward": "Ward 18 - Mankapur, Nagpur",
+      "issue_type": "Dark Streetlights",
+      "photo_hash": "7bd7a3d5774ebe2762771462752f73c4715e591c86bc59efe439a8172c4ae330"
+    },
+    "previous_hash": "61752dd98a01f715234f5adaf001a9c99b070d40a5725b28fe922e0936c3159a",
+    "current_hash": "35d0bc87903fd6dab857398c9fe1f37f36e4e3107d97eaed7ad792c1869547cb"
+  }
+]
