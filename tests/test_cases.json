@@ -1,0 +1,30 @@
+[
+  {
+    "test_id": "TC-001",
+    "scenario": "High Priority Pothole - Main Road",
+    "citizen_name": "Test User Alpha",
+    "city": "Bengaluru",
+    "ward": "Ward 150 - Bellandur",
+    "issue_category": "Pothole",
+    "landmark": "Outer Ring Road near Bellandur junction",
+    "coordinates": {"lat": 12.9279, "lng": 77.6811},
+    "description": "Deep pothole crater on main road near school zone causing heavy traffic slowdown.",
+    "mock_image_path": "tests/mock_data/severe_pothole.jpg",
+    "expected_risk_score_min": 85,
+    "expected_department": "Road Maintenance"
+  },
+  {
+    "test_id": "TC-002",
+    "scenario": "Medium Priority Garbage - Residential",
+    "citizen_name": "Test User Beta",
+    "city": "Pune",
+    "ward": "Ward 84 - Indiranagar",
+    "issue_category": "Garbage",
+    "landmark": "Behind central park",
+    "coordinates": {"lat": 18.5204, "lng": 73.8567},
+    "description": "Overflowing public bin, loose debris on sidewalk.",
+    "mock_image_path": "tests/mock_data/garbage_overflow.jpg",
+    "expected_risk_score_min": 40,
+    "expected_department": "Sanitation"
+  }
+]

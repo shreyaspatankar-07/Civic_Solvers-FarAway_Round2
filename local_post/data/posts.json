@@ -1,0 +1,54 @@
+[
+  {
+    "id": "LP-2026-101",
+    "title": "🚧 Emergency Road Patching Complete on Outer Ring Road (Bellandur)",
+    "category": "Municipal Bulletin",
+    "ward": "Ward 150 - Bellandur",
+    "author": "BBMP Carriageway Wing",
+    "timestamp": "2026-08-22T17:00:00Z",
+    "content": "Autonomous drone verification has confirmed completion of deep asphalt pothole restoration on Outer Ring Road near the school zone. Both lanes are now reopened to normal transit flow.",
+    "likes": 42,
+    "comments_count": 8,
+    "badge": "VERIFIED UPDATE",
+    "related_ticket": "CIV-2026-0004"
+  },
+  {
+    "id": "LP-2026-102",
+    "title": "💧 Scheduled Water Line Maintenance Notice - Indiranagar 100ft Road",
+    "category": "Utility Alert",
+    "ward": "Ward 84 - Indiranagar",
+    "author": "BWSSB Regional Water Board",
+    "timestamp": "2026-08-22T14:30:00Z",
+    "content": "Pressure regulation maintenance will be conducted between 10:00 AM and 2:00 PM tomorrow. Potable supply will remain uninterrupted via auxiliary secondary mains.",
+    "likes": 29,
+    "comments_count": 5,
+    "badge": "SCHEDULED MAINTENANCE",
+    "related_ticket": null
+  },
+  {
+    "id": "LP-2026-103",
+    "title": "🌱 Community Solid Waste Segregation Drive & Composting Workshop",
+    "category": "Community Drive",
+    "ward": "Ward 174 - HSR Layout",
+    "author": "HSR Residents Welfare Association",
+    "timestamp": "2026-08-22T11:15:00Z",
+    "content": "Join us this Saturday at Sector 2 Community Park for a live demonstration of decentralized wet-waste composting and ward greening initiatives. Free saplings distributed to attendees!",
+    "likes": 67,
+    "comments_count": 14,
+    "badge": "CITIZEN INITIATIVE",
+    "related_ticket": null
+  },
+  {
+    "id": "LP-2026-104",
+    "title": "💡 Smart LED Streetlight Network Calibration in Koramangala 4th Block",
+    "category": "Municipal Bulletin",
+    "ward": "Ward 110 - Koramangala",
+    "author": "Municipal Electrical Wing",
+    "timestamp": "2026-08-21T19:45:00Z",
+    "content": "35 automated luminaire sensors replaced with energy-efficient daylight harvesting units. Enhanced night illumination on high-pedestrian corridors verified.",
+    "likes": 53,
+    "comments_count": 3,
+    "badge": "VERIFIED UPDATE",
+    "related_ticket": "CIV-2026-0005"
+  }
+]

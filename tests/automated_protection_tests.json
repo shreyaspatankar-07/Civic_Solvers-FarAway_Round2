@@ -1,0 +1,53 @@
+{
+  "automated_protection_tests": [
+    {
+      "test_phase": "Phase 1: Agentic Ingestion & Triage",
+      "test_id": "PT-001",
+      "objective": "Verify Risk Agent handles edge-case inputs without crashing.",
+      "inputs": {
+        "citizen_name": "Automated Tester",
+        "location": "Ward 150 - Bellandur",
+        "coordinates": {"lat": 12.9279, "lng": 77.6811},
+        "description": "Deep pothole crater on main road near school zone causing heavy traffic slowdown.",
+        "image_payload": "tests/assets/severe_pothole_01.jpg"
+      },
+      "expected_system_state": {
+        "vision_agent_classification": "Pothole",
+        "risk_agent_score_range": [80, 100],
+        "blockchain_status": "BLOCK_01_CREATED"
+      }
+    },
+    {
+      "test_phase": "Phase 2: Drone Anti-Fraud Verification (Standard Lift & Hover)",
+      "test_id": "PT-002",
+      "objective": "Ensure the system rejects a duplicate image uploaded as completion proof.",
+      "inputs": {
+        "action": "worker_completion_upload",
+        "ticket_id": "CIV-2026-0009",
+        "worker_id": "WRK-PUNE-01",
+        "image_payload": "tests/assets/severe_pothole_01.jpg"
+      },
+      "expected_system_state": {
+        "drone_verification_agent": "FAILED",
+        "blockchain_status": "FAKE_COMPLETION_DETECTED",
+        "ui_alert": "Fraud Detected: Image hashes match original report."
+      }
+    },
+    {
+      "test_phase": "Phase 3: GPS Spoofing Protection",
+      "test_id": "PT-003",
+      "objective": "Verify the drone agent rejects completion photos taken outside the 50-meter radius of the original complaint.",
+      "inputs": {
+        "action": "worker_completion_upload",
+        "ticket_id": "CIV-2026-0012",
+        "image_payload": "tests/assets/resolved_pothole_valid.jpg",
+        "exif_gps_data": {"lat": 19.0760, "lng": 72.8777}
+      },
+      "expected_system_state": {
+        "drone_verification_agent": "FAILED",
+        "blockchain_status": "REQUIRES_REWORK",
+        "error_log": "GPS mismatch boundary exceeded."
+      }
+    }
+  ]
+}
