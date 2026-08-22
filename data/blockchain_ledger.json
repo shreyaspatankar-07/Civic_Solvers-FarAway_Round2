@@ -241,5 +241,14 @@
     "previous_hash": "deb64e2778ce7503101836747b80e397b987a374d583173cad6e46408edda3f3",
     "block_hash": "a5781bfbeb26e98b34a05c26b7ba533ff7ef918c1b71b93d672070bc6f6bc1b1",
     "signer": "CITIZEN_ANANYA_SHARMA"
+  },
+  {
+    "block_index": 27,
+    "timestamp": "2026-08-22T20:09:46.780348Z",
+    "complaint_id": "CIV-2026-0012",
+    "action": "STATE_TRANSITION_IN_PROGRESS",
+    "previous_hash": "a5781bfbeb26e98b34a05c26b7ba533ff7ef918c1b71b93d672070bc6f6bc1b1",
+    "block_hash": "a199a63df30de18b479b5e671822a4b04a9f3983f81ca58ec5b7d2299619506f",
+    "signer": "WRK-PUNE-02"
   }
 ]
