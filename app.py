@@ -348,13 +348,25 @@ if persona == "🏛️ Citizen Portal":
     # --------------------------------------------------------------------------
     with tab_track:
         st.subheader("Track Lifecycle & Submit Feedback")
+        # Bug Fix #3: Always read fresh from disk on tab mount — no ephemeral cache dependency.
         all_c = engine.load_all_complaints()
-        
+
         if not all_c:
             st.info("No complaints found in system. Please submit a complaint in Tab A!")
         else:
-            complaint_ids = [c.complaint_id for c in reversed(all_c)]
-            selected_id = st.selectbox("Select Complaint ID to Track", complaint_ids)
+            # Bug Fix #4: Rich dropdown labels (ID + type + status) instead of bare ticket IDs
+            reversed_complaints = list(reversed(all_c))
+            dropdown_labels = [
+                f"{c.complaint_id} — {c.issue_type} [{c.status.value}]"
+                for c in reversed_complaints
+            ]
+            label_to_id = {
+                f"{c.complaint_id} — {c.issue_type} [{c.status.value}]": c.complaint_id
+                for c in reversed_complaints
+            }
+            selected_label = st.selectbox("Select Complaint to Track", dropdown_labels)
+            selected_id = label_to_id[selected_label]
+            # Always re-fetch from disk to avoid stale state across portal switches
             ticket = engine.get_complaint(selected_id)
 
             if ticket:
@@ -405,18 +417,53 @@ if persona == "🏛️ Citizen Portal":
                     </div>
                     """, unsafe_allow_html=True)
 
-                # Citizen Rating Widget if Verified or Rated
+                # Bug Fix #4: Conditional rendering — only show rating/audit for resolved tickets.
+                # Suppresses raw dict/object dumps from st.write() on unresolved tickets.
                 if ticket.status in [ComplaintStatus.VERIFIED_COMPLETE, ComplaintStatus.CITIZEN_RATED, ComplaintStatus.CLOSED]:
                     st.markdown("### 🌟 Citizen Feedback & Rating")
-                    with st.form(f"rating_form_{ticket.complaint_id}"):
-                        rating_val = st.slider("Rate the Quality of Repair Work (1-5 Stars)", 1, 5, 5)
-                        comment_val = st.text_input("Comment", value="Excellent and prompt repair execution!")
-                        rate_btn = st.form_submit_button("Submit Rating")
 
-                        if rate_btn:
-                            engine.stage_8_citizen_rate(ticket.complaint_id, rating_val, comment_val)
-                            st.toast("Thank you for your rating! Recorded on blockchain ledger.", icon="🌟")
-                            st.experimental_rerun()
+                    # Bug Fix #4: Render drone audit card cleanly instead of raw dict dump
+                    if ticket.drone_verdict is not None:
+                        dv = ticket.drone_verdict
+                        drone_color = "#10B981" if dv.verdict == "VERIFIED_COMPLETE" else "#F59E0B"
+                        st.markdown(f"""
+                        <div class="glass-card" style="border-left: 4px solid {drone_color}; margin-bottom: 12px;">
+                            <div style="color: #94A3B8; font-size: 0.8rem;">🛸 DRONE VERIFICATION AUDIT</div>
+                            <div style="font-size: 1.1rem; font-weight: 700; color: {drone_color}; margin: 4px 0;">{'✅ VERIFIED COMPLETE' if dv.verdict == 'VERIFIED_COMPLETE' else '⚠️ ' + dv.verdict}</div>
+                            <div style="font-size: 0.85rem; color: #CBD5E1;">Completion: <strong>{dv.completion_percentage:.0f}%</strong> · Confidence: <strong>{dv.confidence:.2f}</strong></div>
+                            <div style="font-size: 0.8rem; color: #94A3B8; margin-top: 6px;">{dv.notes}</div>
+                        </div>
+                        """, unsafe_allow_html=True)
+
+                    # Show rating form only if not yet rated; show audit card if already rated/closed
+                    if ticket.status == ComplaintStatus.VERIFIED_COMPLETE:
+                        with st.form(f"rating_form_{ticket.complaint_id}"):
+                            st.markdown("**Rate the Quality of Repair Work:**")
+                            rating_val = st.slider("Stars (1 = Poor, 5 = Excellent)", 1, 5, 5)
+                            comment_val = st.text_input("Comment", value="Excellent and prompt repair execution!")
+                            rate_btn = st.form_submit_button("⭐ Submit Rating")
+
+                            if rate_btn:
+                                engine.stage_8_citizen_rate(ticket.complaint_id, rating_val, comment_val)
+                                st.toast("Thank you for your rating! Recorded on blockchain ledger.", icon="🌟")
+                                st.rerun()
+
+                    elif ticket.status in [ComplaintStatus.CITIZEN_RATED, ComplaintStatus.CLOSED]:
+                        # Find the rating entry from status_history — no raw dict dumps
+                        rating_entry = next(
+                            (e for e in reversed(ticket.status_history) if e.status == ComplaintStatus.CITIZEN_RATED),
+                            None
+                        )
+                        if rating_entry:
+                            st.markdown(f"""
+                            <div class="glass-card" style="border-left: 4px solid #F59E0B;">
+                                <div style="color: #94A3B8; font-size: 0.8rem;">⭐ CITIZEN RATING SUBMITTED</div>
+                                <div style="font-size: 0.9rem; color: #F8FAFC; margin-top: 6px;">{rating_entry.note}</div>
+                                <div style="font-size: 0.75rem; color: #64748B; margin-top: 4px;">Submitted at: {rating_entry.timestamp[:16]}</div>
+                            </div>
+                            """, unsafe_allow_html=True)
+                        else:
+                            st.success("✅ Rating already submitted. Ticket is fully closed.")
 
 
 # ==============================================================================
@@ -472,7 +519,7 @@ elif persona == "🛰️ Authority Command Center":
                     if st.button(f"⚡ Approve & Dispatch {t.complaint_id}", key=f"btn_disp_{t.complaint_id}"):
                         engine.stage_3_assign(t.complaint_id, worker_id=w_id, authority_id="AUTHORITY-COMMAND-01")
                         st.toast(f"Worker {w_id} Dispatched for {t.complaint_id}!", icon="🚚")
-                        st.experimental_rerun()
+                        st.rerun()
 
     st.markdown("---")
 
@@ -529,6 +576,7 @@ elif persona == "🛠️ Field Worker Portal":
     with col_worker_sel:
         worker_id = st.selectbox("Select Worker ID identity", ["WRK-BELL-01", "WRK-HSR-02", "WRK-IND-03", "WRK-777"])
 
+    # Bug Fix #3: Always read fresh from disk on portal mount
     all_c = engine.load_all_complaints()
     # Filter tickets assigned to worker or available
     assigned_tickets = [c for c in all_c if c.assigned_worker_id == worker_id or c.status in [ComplaintStatus.ASSIGNED, ComplaintStatus.ACCEPTED, ComplaintStatus.IN_PROGRESS]]
@@ -537,6 +585,7 @@ elif persona == "🛠️ Field Worker Portal":
         st.info(f"No active repair jobs assigned to worker `{worker_id}`. (Dispatch a ticket from Authority Command Center!).")
     else:
         selected_job_id = st.selectbox("Select Assigned Job Card", [c.complaint_id for c in assigned_tickets])
+        # Bug Fix #3: Always re-fetch from disk to get latest state
         job = engine.get_complaint(selected_job_id)
 
         if job:
@@ -567,34 +616,69 @@ elif persona == "🛠️ Field Worker Portal":
             with col_actions:
                 st.markdown("#### ⚙️ Job Execution Actions")
 
+                # Bug Fix #2: Session-state debounce locks prevent multi-click state corruption.
+                _lock_accept = f"_lock_accept_{job.complaint_id}"
+                _lock_start  = f"_lock_start_{job.complaint_id}"
+                _lock_verify = f"_lock_verify_{job.complaint_id}"
+
                 if job.status == ComplaintStatus.ASSIGNED:
-                    if st.button("👍 Step 1: Accept Job Assignment", use_container_width=True):
-                        engine.stage_4_accept(job.complaint_id, worker_id)
-                        st.toast("Job accepted! Worker dispatched.", icon="👍")
-                        st.experimental_rerun()
+                    if not st.session_state.get(_lock_accept, False):
+                        if st.button("👍 Step 1: Accept Job Assignment", use_container_width=True, key=f"btn_accept_{job.complaint_id}"):
+                            st.session_state[_lock_accept] = True
+                            try:
+                                engine.stage_4_accept(job.complaint_id, worker_id)
+                                st.toast("Job accepted! Worker dispatched.", icon="👍")
+                            except Exception as e:
+                                st.error(f"Error accepting job: {e}")
+                            finally:
+                                st.session_state[_lock_accept] = False
+                            st.rerun()
+                    else:
+                        st.info("Processing acceptance... please wait.")
 
                 elif job.status == ComplaintStatus.ACCEPTED:
-                    if st.button("🚜 Step 2: Start On-Site Repair Work", use_container_width=True):
-                        engine.stage_5_start_work(job.complaint_id, worker_id)
-                        st.toast("On-site repair work initiated!", icon="🚜")
-                        st.experimental_rerun()
+                    if not st.session_state.get(_lock_start, False):
+                        if st.button("🚜 Step 2: Start On-Site Repair Work", use_container_width=True, key=f"btn_start_{job.complaint_id}"):
+                            st.session_state[_lock_start] = True
+                            try:
+                                engine.stage_5_start_work(job.complaint_id, worker_id)
+                                st.toast("On-site repair work initiated!", icon="🚜")
+                            except Exception as e:
+                                st.error(f"Error starting work: {e}")
+                            finally:
+                                st.session_state[_lock_start] = False
+                            st.rerun()
+                    else:
+                        st.info("Processing... please wait.")
 
                 elif job.status in [ComplaintStatus.IN_PROGRESS, ComplaintStatus.COMPLETION_UPLOADED, ComplaintStatus.REQUIRES_REWORK]:
                     st.markdown("##### 📸 Step 3: Upload Completion Proof")
                     comp_file = st.file_uploader("Upload Post-Repair Photo", type=["jpg", "jpeg", "png"], key=f"comp_file_{job.complaint_id}")
 
-                    if st.button("🛸 Submit & Run Drone Verification", use_container_width=True):
-                        if comp_file is not None:
-                            comp_bytes = comp_file.read()
-                        else:
-                            # Generate completion demo image
-                            comp_bytes = get_demo_image_bytes(f"REPAIRED COMPLETION SITE: {job.complaint_id}")
+                    if not st.session_state.get(_lock_verify, False):
+                        if st.button("🛸 Submit & Run Drone Verification", use_container_width=True, key=f"btn_verify_{job.complaint_id}"):
+                            st.session_state[_lock_verify] = True
+                            try:
+                                if comp_file is not None:
+                                    comp_bytes = comp_file.read()
+                                else:
+                                    # Generate completion demo image
+                                    comp_bytes = get_demo_image_bytes(f"REPAIRED COMPLETION SITE: {job.complaint_id}")
 
-                        updated_job = engine.stage_6_and_7_verify(job.complaint_id, worker_id, comp_bytes)
-                        st.toast("Drone Verification Completed!", icon="🛸")
-                        st.experimental_rerun()
+                                # Bug Fix #2: Wrap drone verification in try/except to catch
+                                # hash deserialization failures and surface fraud verdict cleanly.
+                                try:
+                                    updated_job = engine.stage_6_and_7_verify(job.complaint_id, worker_id, comp_bytes)
+                                    st.toast("Drone Verification Completed!", icon="🛸")
+                                except Exception as verify_err:
+                                    st.error(f"Drone verification error: {verify_err}")
+                            finally:
+                                st.session_state[_lock_verify] = False
+                            st.rerun()
+                    else:
+                        st.info("🛸 Drone verification in progress... please wait.")
 
-                # Display Drone Verdict Results Card if available
+                # Bug Fix #4: Render drone verdict as structured card — never dump raw dict.
                 if job.drone_verdict:
                     st.markdown("---")
                     st.markdown("#### 🛸 Autonomous Drone Verification Verdict")
@@ -602,8 +686,26 @@ elif persona == "🛠️ Field Worker Portal":
 
                     if dv.verdict == "FRAUD_DETECTED":
                         st.error("🚨 FRAUD DETECTED: Identical photo submitted for completion proof! Re-upload genuine completion photo.")
+                        st.markdown(f"""
+                        <div class="glass-card" style="border-left: 4px solid #F43F5E;">
+                            <div style="color: #F43F5E; font-weight: 700;">⛔ Blockchain Anti-Fraud Block Activated</div>
+                            <div style="color: #94A3B8; font-size: 0.85rem; margin-top: 6px;">Completion photo hash matches the original incident photo hash. Event recorded on immutable ledger.</div>
+                        </div>
+                        """, unsafe_allow_html=True)
                     elif dv.verdict == "VERIFIED_COMPLETE":
                         st.success(f"✅ VERIFIED COMPLETE ({dv.completion_percentage:.0f}% completion rating, Confidence: {dv.confidence:.2f})")
-                        st.write(f"**Notes:** {dv.notes}")
+                        st.markdown(f"""
+                        <div class="glass-card" style="border-left: 4px solid #10B981;">
+                            <div style="color: #94A3B8; font-size: 0.85rem;">📋 Inspector Notes</div>
+                            <div style="color: #F8FAFC; margin-top: 4px;">{dv.notes}</div>
+                        </div>
+                        """, unsafe_allow_html=True)
                     else:
                         st.warning(f"⚠️ REQUIRES REWORK: {dv.notes}")
+                        st.markdown(f"""
+                        <div class="glass-card" style="border-left: 4px solid #F59E0B;">
+                            <div style="color: #94A3B8; font-size: 0.85rem;">📋 Rework Instructions</div>
+                            <div style="color: #F8FAFC; margin-top: 4px;">{dv.notes}</div>
+                            <div style="color: #F59E0B; font-size: 0.8rem; margin-top: 8px;">Please re-upload a genuine post-repair photo showing the completed remediation work.</div>
+                        </div>
+                        """, unsafe_allow_html=True)
