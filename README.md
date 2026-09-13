@@ -17,7 +17,7 @@
 - 🌐 **Live Web Application**: [civic-solvers-ai.streamlit.app](https://civic-solvers-ai.streamlit.app/)
 - 💻 **Source Code**: [GitHub Repository](https://github.com/shreyaspatankar-07/Civic_Solvers-FarAway_Round2)
 - 📊 **Presentation Deck**: [Civic Solvers Pitch Deck (PPTX)](./Civic_Solvers_Presentation_Final%20(2.2).pptx) *(or replace with your Google Slides / PDF link)*
-- 🎥 **Video Demo**: [![Watch Demo Video](https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-red?style=for-the-badge&logo=youtube)](https://YOUR_DEMO_VIDEO_URL_HERE) *(Replace with your actual demo video link)*
+- 🎥 **Video Demo**: [![Watch Demo Video](https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-red?style=for-the-badge&logo=youtube)](https://youtu.be/oDWnz117LQU) 
 
 ---
 
